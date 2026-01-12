@@ -1,0 +1,17 @@
+pkgbase = loonggpu-driver-bin
+	pkgdesc = Meta package for LoongGPU drivers
+	pkgver = 1.0.2_lnd25.1.rc1.7
+	pkgrel = 1
+	url = https://pkg.loongnix.cn/
+	arch = loong64
+	license = LicenseRef-Proprietary
+	depends = loonggpu-kernel-dkms-bin=1.0.2_lnd25.1.rc1.7
+	depends = firmware-loongson-graphics-bin=1.0.2_lnd25.1.rc1.7
+	depends = libldrm-bin=1.0.2_lnd25.1.rc1.7
+	depends = libloong-gpucomp-bin=1.0.2_lnd25.1.rc1.7
+	depends = loonggl-bin=1.0.2_lnd25.1.rc1.7
+	depends = xserver-xorg-video-loonggpu-bin=1.0.2_lnd25.1.rc1.7
+	provides = loonggpu-driver
+	conflicts = loonggpu-driver
+
+pkgname = loonggpu-driver-bin
